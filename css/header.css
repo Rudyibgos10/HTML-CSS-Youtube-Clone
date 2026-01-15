@@ -1,0 +1,237 @@
+/*Header*/
+
+.header{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid rgb(222, 222, 222);
+    height: 57px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    top: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+    background-color: white;
+    z-index: 100;
+}
+
+.left-section{
+    display: flex;
+    align-items: center;
+}
+
+.hamburger-icon{
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+
+.youtube-logo-icon{
+    height: 24px;
+}
+
+.middle-section{
+   display: flex;
+   align-items: center;
+   flex: 1;
+   margin-left: 60px;
+   max-width: 470px;
+}
+
+.search-bar{
+    height: 40px;
+    width: 0;
+    flex: 1;
+    font-size: 16px;
+    padding-left: 10px;
+    border: 1px solid rgb(192, 192, 192);
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+}
+
+.search-bar::placeholder{
+    font-family: Roboto, Arial;
+    font-size: 16px;
+}
+
+.search-button{
+    height: 44px;
+    width: 66px;
+    background-color: rgb(247, 247, 247);
+    border: 1px solid rgb(192, 192, 192);
+    cursor: pointer;
+    margin-left: -1px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-button .tooltip{
+    background-color: gray;
+    padding: 4px 8px;
+    border-radius: 2px;
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.20s;
+    pointer-events: none;
+}
+
+.search-button:hover .tooltip{
+    opacity: 1;
+}
+
+.search-icon{
+    height: 25px;
+}
+
+.voice-search-button{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(247, 247, 247);
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.voice-search-button .tooltip{
+    background-color: gray;
+    padding: 4px 8px;
+    border-radius: 2px;
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.20s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.voice-search-button:hover .tooltip{
+    opacity: 1;
+}
+
+.voice-search-icon{
+    height: 25px;
+}
+
+.right-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 182px;
+    margin-right: 24px;
+    margin-left: 29px;
+    flex-shrink: 0;
+}
+
+.upload-icon-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.upload-icon-container .tooltip{
+    background-color: gray;
+    padding: 4px 8px;
+    border-radius: 2px;
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.20s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.upload-icon-container:hover .tooltip{
+    opacity: 1;
+}
+
+.upload-icon{
+    height: 24px;
+}
+
+.youtube-apps-icon-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.youtube-apps-icon-container .tooltip{
+    background-color: gray;
+    padding: 4px 8px;
+    border-radius: 2px;
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.20s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.youtube-apps-icon-container:hover .tooltip{
+    opacity: 1;
+}
+
+.youtube-apps-icon{
+    height: 24px;
+}
+
+.notifications-icon-container{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.notifications-icon{
+    height: 24px;
+}
+
+.notifications-count{
+    position: absolute;
+    background-color: rgb(182, 0, 0);
+    color: white;
+    top: -2px;
+    right: -5px;
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    padding: 2px 5px;
+    border-radius: 10px;
+}
+
+.notifications-icon-container .tooltip{
+    background-color: gray;
+    padding: 4px 8px;
+    border-radius: 2px;
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    bottom: -30px;
+    opacity: 0;
+    transition: opacity 0.20s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.notifications-icon-container:hover .tooltip{
+    opacity: 1;
+}
+
+.my-channel-profile{
+    height: 32px;
+    border-radius: 16px;
+}
+
+/*Header's End*/
